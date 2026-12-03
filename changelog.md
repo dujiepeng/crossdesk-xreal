@@ -4,6 +4,20 @@
 
 ---
 
+## [0.2.0] - 2026-12-03
+
+- **修改版本**：`0.2.0`
+- **修改时间**：2026-12-03
+- **修改人**：dujiepeng
+- **修改内容**：
+  1. 在 `dujiepeng/crossdesk` 的 `dev` 分支落地 XREAL One Pro（方案 B + 选项 2A）首版功能（客户端版本迭代至 `1.7.9` / Android Build `8`）：
+     - macOS 被控端新增独立 `CrossDesk Ultrawide Display`（首选 `3840×1080@60Hz`）及桌面设置开关；
+     - Android 控制端新增 `XrealExternalDisplay` 外接眼镜全屏投屏、手机暗屏触控板模式及超宽自动 `High + 60fps` 画质升级；
+     - 新增 `.github/workflows/release-xreal.yml`，支持自动打包 Android arm64 APK 与 macOS Apple Silicon `.pkg` 并发布至 GitHub Release。
+  2. 同步创建本仓库 `dev` 分支并更新版本号至 `0.2.0`。
+
+---
+
 ## [0.1.0] - 2026-12-03
 
 - **修改版本**：`0.1.0`
